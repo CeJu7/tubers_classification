@@ -1,0 +1,7 @@
+path: ..\data\processed\yolo
+train: images/train
+val: images/val
+nc: 2
+names:
+- olluco
+- potato

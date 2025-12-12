@@ -1,0 +1,24 @@
+# Ignorar carpetas grandes
+data/
+datasets/
+images/
+outputs/
+
+# Ignorar archivos de modelos
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Ignorar imágenes pesadas
+*.jpg
+*.png
+
+# Ignorar archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Ignorar videos
+*.mp4
+*.avi
